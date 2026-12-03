@@ -1,0 +1,33 @@
+# --- net_tracer personal data (never commit these) ---
+app_settings.json
+device_state.json
+oui_cache.json
+net_tracer_error.log
+network_tracer_error.log
+
+# Exports from the app
+network_snapshot_*.json
+network_snapshot_*.txt
+bluetooth_nearby*.csv
+devices*.csv
+
+# --- PyInstaller build output ---
+build/
+dist/
+*.spec
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
