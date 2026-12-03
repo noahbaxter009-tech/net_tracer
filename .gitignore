@@ -1,0 +1,66 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging and build output
+build/
+dist/
+*.egg
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+
+# PyInstaller
+*.manifest
+*.spec.bak
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.old
+*.swp
+*~
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Generated reports (remove this rule if reports should be versioned)
+reports/
+test_results/
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Windows/macOS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary archives
+*.zip
+*.7z
+*.rar
+
+# Built executables
+*.exe
